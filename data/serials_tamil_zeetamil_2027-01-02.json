@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-02",
+  "channel": "Zee Tamil",
+  "total": 2,
+  "found": 0,
+  "serials": [
+    {
+      "title": "Vaagai Sooda Vaa | 01-01-2027 | Zee Tamil Serial",
+      "href": "https://www.tamildhool.tech/zee-tamil/zee-tamil-serial/vaagai-sooda-vaa/vaagai-sooda-vaa-01-01-2027-zee-tamil-serial/",
+      "srcset": [
+        "https://www.tamildhool.tech/wp-content/uploads/2026/01/vaa.jpg.webp",
+        "https://www.tamildhool.tech/wp-content/uploads/2026/01/vaa.jpg"
+      ],
+      "dailymotion_id": null,
+      "dailymotion_url": null,
+      "jwplayer_url": null,
+      "error": "no video links found"
+    },
+    {
+      "title": "Karthigai Deepam | 01-01-2027 | Zee Tamil Serial",
+      "href": "https://www.tamildhool.tech/zee-tamil/zee-tamil-serial/karthigai-deepam/karthigai-deepam-01-01-2027-zee-tamil-serial/",
+      "srcset": [
+        "https://www.tamildhool.tech/wp-content/uploads/2025/07/kd1.jpg.webp",
+        "https://www.tamildhool.tech/wp-content/uploads/2025/07/kd1.jpg"
+      ],
+      "dailymotion_id": null,
+      "dailymotion_url": null,
+      "jwplayer_url": null,
+      "error": "no video links found"
+    }
+  ]
+}
